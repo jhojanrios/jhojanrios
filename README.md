@@ -63,9 +63,5 @@ Software developer focused on backend development. I am also interested in UI/UX
 ## <img width="100%" src="./assets/03-github-activity.svg" alt="03 GitHub activity" />
 
 <p align="center">
-  <a href="https://github.com/jhojanrios">View GitHub activity</a>
-</p>
-
-<p align="center">
-  <img src="./assets/jhojan-s-github-contribution-streak.svg" alt="Jhojan's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=jhojanrios&background=0B0B0B&border=FCEE09&stroke=00F0FF&ring=FCEE09&fire=FF003C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FCEE09&sideLabels=00F0FF&dates=FFFFFF" alt="Jhojan's GitHub contribution streak" />
 </p>
