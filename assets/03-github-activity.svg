@@ -1,0 +1,21 @@
+
+      <svg
+        width="854"
+        height="86"
+        viewBox="0 0 854 86"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <style>
+      .text {   font-size: 30px;   font-weight: 700;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  } .desc {   font-size: 20px;   font-weight: 500;   font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;  }
+      .text, .desc {   animation: fadeIn 1.2s ease-in-out forwards;  } @keyframes fadeIn {   from {     opacity: 0;   }   to {     opacity: 1;   }  }
+    </style>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 854 86"
+        >
+
+          <path fill="#0B0B0B"  fill-opacity="1" d="m 0 0 l 0 86 l 854 0 l 0 -86 z"></path>
+        </svg>
+         <text text-anchor="middle" dominant-baseline="middle" x="26%" y="55%" class="text" style="fill:#FCEE09;" stroke="#none" stroke-width="1" >03 GITHUB ACTIVITY</text>
+
+      </svg>
